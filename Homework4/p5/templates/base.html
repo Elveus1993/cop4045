@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>My Python Comment Board</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 2rem auto;
+        max-width: 800px;
+        padding: 0 1rem;
+      }
+
+      label {
+        display: block;
+        font-weight: bold;
+        margin-top: 1rem;
+      }
+
+      input,
+      textarea {
+        box-sizing: border-box;
+        margin-top: 0.35rem;
+        padding: 0.5rem;
+        width: 100%;
+      }
+
+      textarea {
+        min-height: 7rem;
+      }
+
+      button {
+        margin-top: 1rem;
+        padding: 0.6rem 1rem;
+      }
+
+      table {
+        border-collapse: collapse;
+        margin-top: 1rem;
+        width: 100%;
+      }
+
+      td {
+        border-bottom: 1px solid #ddd;
+        padding: 0.75rem;
+        vertical-align: top;
+      }
+
+      .post-meta {
+        min-width: 10rem;
+      }
+
+      .timestamp {
+        color: gray;
+        display: block;
+        margin-top: 0.3rem;
+      }
+
+      .hashtags {
+        display: block;
+        margin-top: 0.5rem;
+      }
+
+      .comment-text {
+        white-space: pre-wrap;
+      }
+
+      footer {
+        margin-top: 2rem;
+      }
+    </style>
+  </head>
+  <body>
+    {% block content %}{% endblock %}
+  </body>
+</html>

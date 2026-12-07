@@ -1,0 +1,22 @@
+<table>
+  <tbody>
+    {% for post in comments %}
+      <tr>
+        <td class="post-meta">
+          <strong>{{ post["author"] }}</strong>
+          <span class="timestamp">{{ post["timestamp"] }}</span>
+        </td>
+        <td>
+          <span class="comment-text">{{ post["comment text"] }}</span>
+          {% if post["hashtags"] %}
+            <span class="hashtags">{{ post["hashtags"] }}</span>
+          {% endif %}
+        </td>
+      </tr>
+    {% else %}
+      <tr>
+        <td colspan="2">{{ empty_message }}</td>
+      </tr>
+    {% endfor %}
+  </tbody>
+</table>

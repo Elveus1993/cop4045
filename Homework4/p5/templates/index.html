@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+
+{% block content %}
+  {% if user_name %}
+    <h1>Hello {{ user_name }} !</h1>
+  {% else %}
+    <h1>Hello !</h1>
+  {% endif %}
+
+  <form method="post" action="{{ url_for('index') }}">
+    <label for="user_name">User Name</label>
+    <input
+      id="user_name"
+      name="user_name"
+      type="text"
+      value="{{ user_name }}"
+      required
+    >
+
+    <label for="hashtags">Hashtags</label>
+    <input
+      id="hashtags"
+      name="hashtags"
+      type="text"
+      placeholder="#NBA,#Heat"
+    >
+
+    <label for="comment">Comment</label>
+    <textarea
+      id="comment"
+      name="comment"
+      placeholder="Enter comment here..."
+    ></textarea>
+
+    <button type="submit">Send Comment</button>
+  </form>
+
+  {% include "search_form.html" %}
+
+  <h2>Recent Posts</h2>
+  {% include "comments_table.html" %}
+
+  <footer>Program author: Edna Elveus</footer>
+{% endblock %}

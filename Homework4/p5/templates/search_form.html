@@ -1,0 +1,15 @@
+<h2>Search Comments:</h2>
+<form method="get" action="/search">
+  <label for="q">Enter search text:</label>
+  <input id="q" name="q" type="text" value="{{ q|default('') }}">
+
+  <label for="author">Author:</label>
+  <input
+    id="author"
+    name="author"
+    type="text"
+    value="{{ author|default('') }}"
+  >
+
+  <button type="submit">Search</button>
+</form>
